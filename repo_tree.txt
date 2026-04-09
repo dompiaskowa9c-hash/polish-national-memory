@@ -1,0 +1,27 @@
+poland_memory_pack/
+  README.md
+  data/bibliography.csv
+  data/poland_memory.yaml
+  data/poland_memory_bibliography.xlsx
+  data/poland_memory_examples.jsonl
+  data/timeline.csv
+  docs/Poland_Memory_Pack_Report.docx
+  docs/Poland_Memory_Pack_Report.pdf
+  docs/polish_memory_longform.md
+  docs/rights_and_limitations.md
+  docs/source_catalog.md
+  prompts/master_context_long.txt
+  prompts/master_context_short.txt
+  prompts/system_prompt.txt
+  refs/public_domain/amber_route_pomorskie.pdf
+  refs/public_domain/last_king_of_poland_public_domain.pdf
+  refs/public_domain/yivo_poland_1795_1939.pdf
+  refs/public_domain/yivo_polish_jewry_chronology.pdf
+  repo_tree.txt
+  screenshots/amber_route_p1.png
+  screenshots/last_king_p13.png
+  screenshots/last_king_p17.png
+  screenshots/yivo_1795_1939_p1.png
+  screenshots/yivo_chronology_p1.png
+  screenshots/yivo_chronology_p2.png
+  screenshots/yivo_chronology_p3.png
